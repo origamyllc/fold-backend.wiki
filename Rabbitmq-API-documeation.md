@@ -31,12 +31,90 @@
 ````
 
 * **exchanges**: the exchanges to be created 
+
 for each exchange the following fields are to be defined 
 
-           * id for the created exchange
-           * name of the exchange
-           * options for the exchange
-
+````js
+  {
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "exchanges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "options": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "options"
+        ]
+      }
+    },
+    "queues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "options": {
+            "type": "object",
+            "properties": {}
+          },
+          "binding": {
+            "type": "object",
+            "properties": {
+              "exchange": {
+                "type": "string"
+              },
+              "key": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "exchange",
+              "key"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "options",
+          "binding"
+        ]
+      }
+    }
+  },
+  "required": [
+    "exchanges",
+    "queues"
+  ]
+}
+``````
  
 * **queues**: the queuses to be created 
 
