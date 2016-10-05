@@ -40,7 +40,7 @@
  }
 ```
 
-##subscribing a queue in rabbitmq 
+##Subscribing a queue in rabbitmq 
 
 ```js
 
