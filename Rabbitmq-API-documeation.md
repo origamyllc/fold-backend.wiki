@@ -31,6 +31,11 @@
 ````
 
 * **exchanges**: the exchanges to be created 
+for each exchange the following fields are to be defined 
+* **id** id for the created exchange 
+* **name** name of the exchange 
+* **options** options for the exchange 
+ 
 * **queues**: the queuses to be created 
 
 ##Publishing a message to rabbitmq
