@@ -19,4 +19,4 @@ Welcome to the fold-backend wiki!
 * Update Document By Doc Id With Json Object
 * Delete Document By Id
 
-
+## Redis 
