@@ -2,29 +2,26 @@ Welcome to the fold-backend wiki!
 
 Backend as a service Features 
 
-* Import Statement
-* Initialize
-* Build Service
+
+Mongodb 
+
 * Insert/Save JSON
 * Insert/Save JSON Using JSONObject
-* Find All Collections
-* Find All Documents
-* Find All Documents Count
-* Find All Documents (Paging)
 * Find Document By Id
-* Find Document By Key Value
 * Find Documents By Query
 * Find Documents By Query With Paging
 * Find Docs With Query Paging Order By
+* Find All Documents
+* Find All Documents Count
+* Find All Documents (Paging)
 * Update Document By Key Value With JSON String
 * Update Document By Key Value With JSON Object
 * Update Document By Id With JSON String
 * Update Document By Doc Id With Json Object
 * Delete Document By Id
-* Insert Json Doc UsingMap
-* Map Reduce
-* Delete All Documents
-* Find Documents By Location
+
+
+
 * Delete Documents By Key Value
 * Save Or Update Document By Key Value With JSON String
 * Save Or Update Document By Key Value With JSON Object
