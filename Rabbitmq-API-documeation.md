@@ -31,6 +31,7 @@
 ````
 
 * **exchanges**: the exchanges to be created 
+* **queues**: the queuses to be created 
 
 for each exchange the following fields are to be defined 
 
@@ -116,7 +117,7 @@ for each exchange the following fields are to be defined
 }
 ``````
  
-* **queues**: the queuses to be created 
+
 
 ##Publishing a message to rabbitmq
 
