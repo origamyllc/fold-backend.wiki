@@ -39,3 +39,12 @@
       "message":{"ding":"dong!"}
  }
 ```
+
+```js
+
+{
+      "routing_key":"tesla",
+      "queue_name":"jibreel.queue.tesla"
+}
+
+```
