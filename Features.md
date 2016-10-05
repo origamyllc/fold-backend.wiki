@@ -1,4 +1,3 @@
-Welcome to the fold-backend wiki!
 
 ##Backend as a service Features 
 
