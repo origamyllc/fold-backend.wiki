@@ -32,7 +32,10 @@
 ````
 
 ##Publishing a message to rabbitmq
+
+```js
  {
      "queue_name":"jibreel.queue.tesla",
       "message":{"ding":"dong!"}
  }
+```
