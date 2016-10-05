@@ -30,3 +30,9 @@
  }
 
 ````
+
+##Publishing a message to rabbitmq
+ {
+     "queue_name":"jibreel.queue.tesla",
+      "message":{"ding":"dong!"}
+ }
