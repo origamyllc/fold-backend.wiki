@@ -90,9 +90,29 @@ the posted body has the below schema and is enforced with joi
 
 ```js
  {
-     "queue_name":"jibreel.queue.tesla",
-      "message":{"ding":"dong!"}
- }
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "queue_name": {
+      "type": "string"
+    },
+    "message": {
+      "type": "object",
+      "properties": {
+        "ding": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ding"
+      ]
+    }
+  },
+  "required": [
+    "queue_name",
+    "message"
+  ]
+}
 ```
 
 ##Subscribing a queue in rabbitmq 
@@ -100,8 +120,20 @@ the posted body has the below schema and is enforced with joi
 ```js
 
 {
-      "routing_key":"tesla",
-      "queue_name":"jibreel.queue.tesla"
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "routing_key": {
+      "type": "string"
+    },
+    "queue_name": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "routing_key",
+    "queue_name"
+  ]
 }
 
 ```
