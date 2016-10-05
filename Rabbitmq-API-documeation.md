@@ -30,7 +30,7 @@
 
 ````
 
-* exchanges: the exchanges to be created 
+* **exchanges**: the exchanges to be created 
 * queues: the queuses to be created 
 
 ##Publishing a message to rabbitmq
