@@ -115,7 +115,7 @@ the posted body has the below schema and is enforced with joi
 }
 ```
 
-##Subscribing a queue in rabbitmq 
+##Subscribing to a queue in rabbitmq 
 
 ```js
 
