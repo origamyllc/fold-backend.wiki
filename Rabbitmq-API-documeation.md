@@ -34,9 +34,9 @@
 for each exchange the following fields are to be defined 
 
 `````js
-* **id** id for the created exchange
-* **name** name of the exchange
-* **options** options for the exchange
+id for the created exchange
+name of the exchange
+options for the exchange
 `````
  
 * **queues**: the queuses to be created 
