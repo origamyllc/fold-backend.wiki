@@ -33,7 +33,7 @@
 * **exchanges**: the exchanges to be created 
 * **queues**: the queuses to be created 
 
-for each exchange the following fields are to be defined 
+the posted body should have the below schema and is enforced with joi 
 
 ````js
   {
